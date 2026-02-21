@@ -1,0 +1,1262 @@
+
+let red -> r2
+let green -> r3
+let blue -> r4
+let x -> r5
+let y -> r6
+
+    put 138 -> red
+    put 99 -> green
+    put 87 -> blue
+    
+        put 12 -> x
+        put 25 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 2 -> red
+    put 0 -> green
+    put 0 -> blue
+    
+        put 15 -> x
+        put 25 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 18 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 48 -> red
+    put 36 -> green
+    put 40 -> blue
+    
+        put 12 -> x
+        put 24 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 97 -> red
+    put 77 -> green
+    put 84 -> blue
+    
+        put 14 -> x
+        put 24 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 23 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 22 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 21 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 20 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 20 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 18 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 17 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 17 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 16 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 14 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 13 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 18 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 18 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 19 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 5 -> red
+    put 0 -> green
+    put 0 -> blue
+    
+        put 15 -> x
+        put 24 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 14 -> red
+    put 0 -> green
+    put 0 -> blue
+    
+        put 12 -> x
+        put 23 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 12 -> red
+    put 0 -> green
+    put 0 -> blue
+    
+        put 15 -> x
+        put 23 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 18 -> red
+    put 9 -> green
+    put 8 -> blue
+    
+        put 12 -> x
+        put 22 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 52 -> red
+    put 29 -> green
+    put 21 -> blue
+    
+        put 15 -> x
+        put 22 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 97 -> red
+    put 80 -> green
+    put 86 -> blue
+    
+        put 12 -> x
+        put 21 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 98 -> red
+    put 78 -> green
+    put 85 -> blue
+    
+        put 15 -> x
+        put 21 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 3 -> red
+    put 0 -> green
+    put 1 -> blue
+    
+        put 15 -> x
+        put 20 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 89 -> red
+    put 77 -> green
+    put 82 -> blue
+    
+        put 12 -> x
+        put 19 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 92 -> red
+    put 78 -> green
+    put 83 -> blue
+    
+        put 14 -> x
+        put 19 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 99 -> red
+    put 82 -> green
+    put 87 -> blue
+    
+        put 15 -> x
+        put 18 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 95 -> red
+    put 78 -> green
+    put 84 -> blue
+    
+        put 12 -> x
+        put 17 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 1 -> red
+    put 0 -> green
+    put 0 -> blue
+    
+        put 14 -> x
+        put 17 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 27 -> red
+    put 20 -> green
+    put 22 -> blue
+    
+        put 12 -> x
+        put 16 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 216 -> red
+    put 222 -> green
+    put 243 -> blue
+    
+        put 13 -> x
+        put 16 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 15 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 15 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 14 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 14 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 13 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 13 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 13 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 17 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 17 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 17 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 17 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 17 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 10 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 16 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 17 -> x
+        put 5 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 11 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 12 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 13 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 14 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 15 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 8 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 7 -> x
+        put 2 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 8 -> x
+        put 2 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 2 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 0 -> red
+    put 2 -> green
+    put 3 -> blue
+    
+        put 14 -> x
+        put 16 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 0 -> red
+    put 0 -> green
+    put 7 -> blue
+    
+        put 16 -> x
+        put 16 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 214 -> red
+    put 223 -> green
+    put 243 -> blue
+    
+        put 12 -> x
+        put 15 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 111 -> red
+    put 40 -> green
+    put 44 -> blue
+    
+        put 14 -> x
+        put 15 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 134 -> red
+    put 134 -> green
+    put 134 -> blue
+    
+        put 15 -> x
+        put 15 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 118 -> red
+    put 121 -> green
+    put 131 -> blue
+    
+        put 14 -> x
+        put 14 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 29 -> red
+    put 32 -> green
+    put 43 -> blue
+    
+        put 15 -> x
+        put 14 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 0 -> red
+    put 0 -> green
+    put 5 -> blue
+    
+        put 12 -> x
+        put 13 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 217 -> red
+    put 223 -> green
+    put 242 -> blue
+    
+        put 15 -> x
+        put 13 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 2 -> red
+    put 2 -> green
+    put 2 -> blue
+    
+        put 17 -> x
+        put 13 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 12 -> red
+    put 5 -> green
+    put 7 -> blue
+    
+        put 17 -> x
+        put 12 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 212 -> red
+    put 216 -> green
+    put 233 -> blue
+    
+        put 11 -> x
+        put 11 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 54 -> red
+    put 44 -> green
+    put 48 -> blue
+    
+        put 8 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 95 -> red
+    put 78 -> green
+    put 86 -> blue
+    
+        put 10 -> x
+        put 10 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 254 -> red
+    put 254 -> green
+    put 254 -> blue
+    
+        put 8 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 19 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 255 -> red
+    put 255 -> green
+    put 255 -> blue
+    
+        put 9 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 18 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 8 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 9 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+        put 18 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 215 -> red
+    put 220 -> green
+    put 243 -> blue
+    
+        put 10 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 220 -> red
+    put 220 -> green
+    put 220 -> blue
+    
+        put 19 -> x
+        put 9 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 216 -> red
+    put 222 -> green
+    put 241 -> blue
+    
+        put 17 -> x
+        put 8 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 228 -> red
+    put 228 -> green
+    put 228 -> blue
+    
+        put 8 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 233 -> red
+    put 233 -> green
+    put 233 -> blue
+    
+        put 9 -> x
+        put 7 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 84 -> red
+    put 72 -> green
+    put 76 -> blue
+    
+        put 8 -> x
+        put 6 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 0 -> red
+    put 2 -> green
+    put 7 -> blue
+    
+        put 16 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 220 -> red
+    put 225 -> green
+    put 246 -> blue
+    
+        put 17 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 104 -> red
+    put 105 -> green
+    put 114 -> blue
+    
+        put 18 -> x
+        put 4 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 227 -> red
+    put 230 -> green
+    put 252 -> blue
+    
+        put 7 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 2 -> red
+    put 4 -> green
+    put 6 -> blue
+    
+        put 15 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 19 -> red
+    put 22 -> green
+    put 30 -> blue
+    
+        put 16 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+    put 0 -> red
+    put 0 -> green
+    put 4 -> blue
+    
+        put 17 -> x
+        put 3 -> y
+        
+setrxy x y red
+setgxy x y green
+setbxy x y blue

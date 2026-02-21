@@ -1,0 +1,193 @@
+
+let x -> r2
+let y -> r3
+
+let red -> r4
+let green -> r5
+let blue -> r6
+
+put 255 -> red
+put 174 -> green
+put 0 -> blue
+
+let draw -> {
+    setrxy x y red
+    setgxy x y green
+}
+
+let outerA -> {
+    put 3 -> x
+    draw
+    
+    put 4 -> x
+    draw
+    
+    put 5 -> x
+    draw
+    
+    put 6 -> x
+    draw
+    
+    put 7 -> x
+    draw
+    
+    put 8 -> x
+    draw
+    
+    put 9 -> x
+    draw
+    
+    put 10 -> x
+    draw
+    
+    put 11 -> x
+    draw
+    
+    put 12 -> x
+    draw
+}
+
+let outerB -> {
+    outerA
+
+    put 2 -> x
+    draw
+
+    put 13 -> x
+    draw
+}
+
+let outerC -> {
+    outerB
+
+    put 1 -> x
+    draw
+
+    put 14 -> x
+    draw
+}
+
+let outerD -> {
+    outerC
+
+    put 0 -> x
+    draw
+
+    put 15 -> x
+    draw
+}
+
+put 0 -> y
+outerA
+
+put 1 -> y
+outerB
+
+put 2 -> y
+outerC
+
+put 3 -> y
+outerD
+put 4 -> y
+outerD
+put 5 -> y
+outerD
+put 6 -> y
+outerD
+put 7 -> y
+outerD
+put 8 -> y
+outerD
+put 9 -> y
+outerD
+put 10 -> y
+outerD
+put 11 -> y
+outerD
+put 12 -> y
+outerD
+
+put 13 -> y
+outerC
+
+put 14 -> y
+outerB
+
+put 15 -> y
+outerA
+
+put 0 -> red
+put 0 -> green
+put 0 -> blue
+
+put 3 -> x
+put 12 -> y
+draw
+put 4 -> x
+put 12 -> y
+draw
+
+put 12 -> x
+put 12 -> y
+draw
+put 11 -> x
+put 12 -> y
+draw
+
+put 2 -> x
+put 11 -> y
+draw
+put 13 -> x
+put 11 -> y
+draw
+
+put 3 -> x
+put 10 -> y
+draw
+put 4 -> x
+put 10 -> y
+draw
+put 5 -> x
+put 10 -> y
+draw
+
+put 10 -> x
+put 10 -> y
+draw
+put 11 -> x
+put 10 -> y
+draw
+put 12 -> x
+put 10 -> y
+draw
+
+put 5 -> x
+put 9 -> y
+draw
+
+put 12 -> x
+put 9 -> y
+draw
+
+put 5 -> x
+put 4 -> y
+draw
+
+put 5 -> x
+put 3 -> y
+draw
+put 6 -> x
+put 3 -> y
+draw
+put 7 -> x
+put 3 -> y
+draw
+put 8 -> x
+put 3 -> y
+draw
+put 9 -> x
+put 3 -> y
+draw
+put 10 -> x
+put 3 -> y
+draw

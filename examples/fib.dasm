@@ -1,0 +1,46 @@
+
+let sp -> r7 ; Stack pointer
+
+let in -> r0 ; IO
+let out -> r1
+
+let a -> r2 ; Math
+let b -> r3
+let c -> r4
+
+let loop -> r5 ; Loop
+
+put 2 -> sp
+put 1 -> b
+push b -> sp ; Sets the stack to be [0][1]
+
+pause ; Wait for user input
+
+mov in -> a
+sub a b -> loop ; Sets the loop counter to the input - 1
+
+:start
+
+put 1 -> sp
+pop sp -> a
+
+put 2 -> sp
+pop sp -> b
+
+add a b -> c
+
+push c -> sp
+
+put 1 -> sp
+push b -> sp
+
+put 1 -> b
+sub loop b -> loop
+mov loop -> a
+put 0 -> b
+gt a b -> c
+
+tjump c :start
+
+put 2 -> sp
+pop sp -> out

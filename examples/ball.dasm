@@ -1,0 +1,104 @@
+
+let dx -> r2
+let dy -> r3
+
+let x -> r4
+let y -> r5
+
+let storage -> r6
+let storageB -> r7
+
+let w -> 48
+let h -> 27
+
+let in -> r0
+let out -> r1
+
+pause ; Wait for user to input speed
+mov in -> dx
+
+pause
+mov in -> dy
+
+let draw -> {
+    cls
+
+    put 255 -> storage
+
+    setrxy x y storage
+    setgxy x y storage
+    setbxy x y storage
+}
+
+let move -> {
+    add x dx -> x ; x += dx
+    add y dy -> y ; y += dy
+}
+
+let flipX -> {
+    put 0 -> storage
+    put 1 -> storageB
+    sub storage storageB -> storage ; 0 - 1 = -1
+
+    mul dx storage -> dx ; dx *= -1
+}
+
+let flipY -> {
+    put 0 -> storage
+    put 1 -> storageB
+    sub storage storageB -> storage ; 0 - 1 = -1
+
+    mul dy storage -> dy ; dy *= -1
+}
+
+let bounce -> {
+    put 0 -> storage
+    lt x storage -> storage
+
+    fjump storage :endifaxa ; If x < 0
+
+    put 0 -> x
+    flipX
+
+    :endifaxa
+
+    put w -> storage
+    gte x storage -> storage
+
+    fjump storage :endifaxb ; If x >= w
+
+    put w -> x
+    flipX
+
+    :endifaxb
+
+    put 0 -> storage
+    lt y storage -> storage
+
+    fjump storage :endifbxa ; If y < 0
+
+    put 0 -> y
+    flipY
+
+    :endifbxa
+
+    put h -> storage
+    gte y storage -> storage
+
+    fjump storage :endifbxb ; If y >= h
+
+    put h -> y
+    flipY
+
+    :endifbxb
+}
+
+:start
+
+draw
+
+move
+
+bounce
+
+jump :start

@@ -1,0 +1,11831 @@
+
+let red -> r2
+let green -> r3
+let blue -> r4
+let x -> r5
+let y -> r6
+
+put 116 -> red
+put 116 -> green
+put 115 -> blue
+put 27 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 122 -> red
+put 123 -> green
+put 121 -> blue
+put 27 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 22 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 103 -> red
+put 105 -> green
+put 103 -> blue
+put 27 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 124 -> red
+put 125 -> green
+put 124 -> blue
+put 27 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 84 -> red
+put 87 -> green
+put 83 -> blue
+put 27 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 78 -> green
+put 72 -> blue
+put 27 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 80 -> red
+put 86 -> green
+put 78 -> blue
+put 27 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 86 -> red
+put 92 -> green
+put 85 -> blue
+put 27 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 89 -> red
+put 96 -> green
+put 87 -> blue
+put 27 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 104 -> red
+put 108 -> green
+put 103 -> blue
+put 27 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 108 -> red
+put 113 -> green
+put 107 -> blue
+put 27 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 109 -> red
+put 111 -> green
+put 107 -> blue
+put 27 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 22 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 74 -> red
+put 78 -> green
+put 72 -> blue
+put 27 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 52 -> green
+put 40 -> blue
+put 27 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 44 -> green
+put 18 -> blue
+put 27 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 49 -> green
+put 18 -> blue
+put 27 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 60 -> green
+put 47 -> blue
+put 27 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 48 -> green
+put 18 -> blue
+put 27 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 47 -> green
+put 18 -> blue
+put 27 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 70 -> green
+put 54 -> blue
+put 27 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 59 -> green
+put 39 -> blue
+put 27 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 67 -> green
+put 53 -> blue
+put 27 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 52 -> green
+put 3 -> blue
+put 27 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 22 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 46 -> green
+put 3 -> blue
+put 27 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 22 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 32 -> green
+put 9 -> blue
+put 27 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 46 -> green
+put 12 -> blue
+put 27 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 62 -> green
+put 8 -> blue
+put 27 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 37 -> green
+put 10 -> blue
+put 27 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 49 -> green
+put 6 -> blue
+put 27 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 40 -> green
+put 4 -> blue
+put 27 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 44 -> green
+put 8 -> blue
+put 27 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 45 -> green
+put 8 -> blue
+put 27 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 40 -> green
+put 4 -> blue
+put 27 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 27 -> green
+put 8 -> blue
+put 27 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 31 -> green
+put 3 -> blue
+put 27 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 21 -> green
+put 1 -> blue
+put 27 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 41 -> green
+put 35 -> blue
+put 27 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 31 -> green
+put 16 -> blue
+put 27 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 89 -> red
+put 94 -> green
+put 88 -> blue
+put 27 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 126 -> red
+put 127 -> green
+put 126 -> blue
+put 27 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 109 -> red
+put 111 -> green
+put 108 -> blue
+put 27 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 21 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 94 -> red
+put 99 -> green
+put 93 -> blue
+put 27 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 113 -> red
+put 115 -> green
+put 113 -> blue
+put 27 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 83 -> green
+put 81 -> blue
+put 27 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 115 -> red
+put 117 -> green
+put 115 -> blue
+put 27 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 113 -> red
+put 114 -> green
+put 112 -> blue
+put 27 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 120 -> red
+put 122 -> green
+put 120 -> blue
+put 26 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 87 -> red
+put 89 -> green
+put 86 -> blue
+put 26 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 122 -> red
+put 125 -> green
+put 122 -> blue
+put 26 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 131 -> red
+put 133 -> green
+put 131 -> blue
+put 26 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 144 -> red
+put 145 -> green
+put 144 -> blue
+put 26 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 134 -> red
+put 136 -> green
+put 134 -> blue
+put 26 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 134 -> red
+put 137 -> green
+put 134 -> blue
+put 26 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 18 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 111 -> red
+put 115 -> green
+put 110 -> blue
+put 26 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 116 -> red
+put 121 -> green
+put 115 -> blue
+put 26 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 111 -> red
+put 116 -> green
+put 110 -> blue
+put 26 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 133 -> red
+put 135 -> green
+put 132 -> blue
+put 26 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 131 -> red
+put 134 -> green
+put 130 -> blue
+put 26 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 136 -> red
+put 138 -> green
+put 135 -> blue
+put 26 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 20 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 142 -> red
+put 145 -> green
+put 141 -> blue
+put 26 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 150 -> red
+put 152 -> green
+put 150 -> blue
+put 26 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 132 -> red
+put 136 -> green
+put 131 -> blue
+put 26 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 143 -> red
+put 146 -> green
+put 143 -> blue
+put 26 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 145 -> red
+put 148 -> green
+put 145 -> blue
+put 26 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 132 -> red
+put 135 -> green
+put 131 -> blue
+put 26 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 97 -> red
+put 103 -> green
+put 96 -> blue
+put 26 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 17 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 136 -> red
+put 138 -> green
+put 136 -> blue
+put 26 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 24 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 23 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 66 -> red
+put 73 -> green
+put 65 -> blue
+put 26 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 106 -> red
+put 110 -> green
+put 105 -> blue
+put 26 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 24 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 43 -> green
+put 3 -> blue
+put 26 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 11 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 55 -> green
+put 8 -> blue
+put 26 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 54 -> green
+put 7 -> blue
+put 26 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 33 -> green
+put 14 -> blue
+put 26 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 44 -> green
+put 8 -> blue
+put 26 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 48 -> green
+put 9 -> blue
+put 26 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 32 -> green
+put 13 -> blue
+put 26 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 30 -> green
+put 13 -> blue
+put 26 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 29 -> green
+put 13 -> blue
+put 26 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 39 -> green
+put 9 -> blue
+put 26 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 33 -> green
+put 7 -> blue
+put 26 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 29 -> green
+put 10 -> blue
+put 26 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 29 -> green
+put 2 -> blue
+put 26 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 4 -> red
+put 17 -> green
+put 1 -> blue
+put 26 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 87 -> red
+put 89 -> green
+put 87 -> blue
+put 26 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 137 -> red
+put 138 -> green
+put 137 -> blue
+put 26 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 132 -> red
+put 134 -> green
+put 132 -> blue
+put 26 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 136 -> red
+put 137 -> green
+put 136 -> blue
+put 26 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 100 -> red
+put 103 -> green
+put 100 -> blue
+put 26 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 142 -> red
+put 143 -> green
+put 142 -> blue
+put 26 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 147 -> red
+put 148 -> green
+put 147 -> blue
+put 26 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 145 -> red
+put 145 -> green
+put 144 -> blue
+put 26 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 119 -> red
+put 120 -> green
+put 119 -> blue
+put 26 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 151 -> red
+put 152 -> green
+put 151 -> blue
+put 26 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 83 -> red
+put 87 -> green
+put 82 -> blue
+put 25 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 23 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 102 -> red
+put 104 -> green
+put 102 -> blue
+put 25 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 143 -> red
+put 144 -> green
+put 143 -> blue
+put 25 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 95 -> red
+put 98 -> green
+put 94 -> blue
+put 25 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 21 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 124 -> red
+put 126 -> green
+put 124 -> blue
+put 25 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 62 -> green
+put 56 -> blue
+put 25 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 34 -> green
+put 11 -> blue
+put 25 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 45 -> green
+put 11 -> blue
+put 25 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 50 -> green
+put 27 -> blue
+put 25 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 43 -> green
+put 11 -> blue
+put 25 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 45 -> green
+put 26 -> blue
+put 25 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 38 -> green
+put 11 -> blue
+put 25 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 41 -> green
+put 11 -> blue
+put 25 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 52 -> green
+put 36 -> blue
+put 25 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 50 -> green
+put 26 -> blue
+put 25 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 53 -> green
+put 27 -> blue
+put 25 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 49 -> green
+put 12 -> blue
+put 25 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 47 -> green
+put 12 -> blue
+put 25 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 43 -> green
+put 4 -> blue
+put 25 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 39 -> green
+put 2 -> blue
+put 25 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 11 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 31 -> green
+put 2 -> blue
+put 25 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 35 -> green
+put 2 -> blue
+put 25 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 39 -> green
+put 4 -> blue
+put 25 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 47 -> green
+put 10 -> blue
+put 25 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 53 -> green
+put 14 -> blue
+put 25 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 83 -> red
+put 79 -> green
+put 74 -> blue
+put 25 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 66 -> red
+put 56 -> green
+put 43 -> blue
+put 25 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 90 -> red
+put 83 -> green
+put 74 -> blue
+put 25 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 61 -> red
+put 53 -> green
+put 43 -> blue
+put 25 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 46 -> red
+put 38 -> green
+put 24 -> blue
+put 25 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 68 -> red
+put 62 -> green
+put 55 -> blue
+put 25 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 42 -> green
+put 27 -> blue
+put 25 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 72 -> red
+put 65 -> green
+put 57 -> blue
+put 25 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 69 -> red
+put 63 -> green
+put 56 -> blue
+put 25 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 97 -> green
+put 93 -> blue
+put 25 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 56 -> green
+put 52 -> blue
+put 25 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 28 -> green
+put 17 -> blue
+put 25 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 72 -> red
+put 75 -> green
+put 71 -> blue
+put 25 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 64 -> red
+put 68 -> green
+put 64 -> blue
+put 25 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 76 -> green
+put 73 -> blue
+put 25 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 30 -> green
+put 20 -> blue
+put 25 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 74 -> red
+put 77 -> green
+put 73 -> blue
+put 25 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 64 -> red
+put 67 -> green
+put 63 -> blue
+put 25 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 74 -> red
+put 76 -> green
+put 73 -> blue
+put 25 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 75 -> green
+put 73 -> blue
+put 25 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 72 -> red
+put 73 -> green
+put 72 -> blue
+put 25 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 57 -> green
+put 55 -> blue
+put 25 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 100 -> red
+put 104 -> green
+put 100 -> blue
+put 24 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 137 -> red
+put 139 -> green
+put 136 -> blue
+put 24 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 103 -> red
+put 107 -> green
+put 102 -> blue
+put 24 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 123 -> red
+put 125 -> green
+put 123 -> blue
+put 24 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 116 -> red
+put 119 -> green
+put 116 -> blue
+put 24 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 22 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 84 -> red
+put 89 -> green
+put 83 -> blue
+put 24 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 108 -> red
+put 112 -> green
+put 107 -> blue
+put 24 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 22 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 94 -> red
+put 100 -> green
+put 93 -> blue
+put 24 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 97 -> red
+put 104 -> green
+put 96 -> blue
+put 24 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 82 -> green
+put 71 -> blue
+put 24 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 39 -> green
+put 2 -> blue
+put 24 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 41 -> green
+put 2 -> blue
+put 24 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 44 -> green
+put 2 -> blue
+put 24 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 43 -> green
+put 2 -> blue
+put 24 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 46 -> green
+put 3 -> blue
+put 24 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 20 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 42 -> green
+put 3 -> blue
+put 24 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 40 -> green
+put 3 -> blue
+put 24 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 29 -> green
+put 3 -> blue
+put 24 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 38 -> green
+put 6 -> blue
+put 24 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 37 -> green
+put 12 -> blue
+put 24 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 39 -> green
+put 20 -> blue
+put 24 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 49 -> green
+put 17 -> blue
+put 24 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 76 -> red
+put 72 -> green
+put 64 -> blue
+put 24 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 94 -> red
+put 92 -> green
+put 87 -> blue
+put 24 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 121 -> red
+put 119 -> green
+put 116 -> blue
+put 24 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 94 -> red
+put 91 -> green
+put 87 -> blue
+put 24 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 78 -> red
+put 74 -> green
+put 67 -> blue
+put 24 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 98 -> red
+put 96 -> green
+put 93 -> blue
+put 24 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 97 -> red
+put 95 -> green
+put 89 -> blue
+put 24 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 100 -> red
+put 98 -> green
+put 93 -> blue
+put 24 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 112 -> red
+put 110 -> green
+put 106 -> blue
+put 24 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 96 -> red
+put 97 -> green
+put 92 -> blue
+put 24 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 76 -> red
+put 81 -> green
+put 75 -> blue
+put 24 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 23 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 88 -> red
+put 91 -> green
+put 88 -> blue
+put 24 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 79 -> red
+put 82 -> green
+put 78 -> blue
+put 24 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 82 -> red
+put 85 -> green
+put 82 -> blue
+put 24 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 74 -> red
+put 77 -> green
+put 74 -> blue
+put 24 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 82 -> red
+put 84 -> green
+put 82 -> blue
+put 24 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 103 -> red
+put 104 -> green
+put 103 -> blue
+put 24 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 88 -> red
+put 89 -> green
+put 88 -> blue
+put 24 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 59 -> green
+put 56 -> blue
+put 24 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 113 -> red
+put 113 -> green
+put 113 -> blue
+put 24 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 91 -> red
+put 92 -> green
+put 91 -> blue
+put 24 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 100 -> red
+put 101 -> green
+put 100 -> blue
+put 24 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 68 -> red
+put 74 -> green
+put 67 -> blue
+put 23 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 75 -> red
+put 81 -> green
+put 75 -> blue
+put 23 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 101 -> red
+put 106 -> green
+put 101 -> blue
+put 23 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 101 -> red
+put 104 -> green
+put 100 -> blue
+put 23 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 41 -> green
+put 27 -> blue
+put 23 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 90 -> red
+put 96 -> green
+put 89 -> blue
+put 23 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 83 -> red
+put 91 -> green
+put 82 -> blue
+put 23 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 56 -> green
+put 28 -> blue
+put 23 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 84 -> red
+put 96 -> green
+put 82 -> blue
+put 23 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 82 -> red
+put 97 -> green
+put 80 -> blue
+put 23 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 47 -> green
+put 6 -> blue
+put 23 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 58 -> green
+put 3 -> blue
+put 23 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 58 -> green
+put 3 -> blue
+put 23 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 61 -> green
+put 3 -> blue
+put 23 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 53 -> green
+put 3 -> blue
+put 23 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 62 -> green
+put 3 -> blue
+put 23 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 50 -> green
+put 3 -> blue
+put 23 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 52 -> green
+put 3 -> blue
+put 23 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 60 -> green
+put 4 -> blue
+put 23 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 49 -> green
+put 3 -> blue
+put 23 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 58 -> green
+put 12 -> blue
+put 23 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 49 -> green
+put 10 -> blue
+put 23 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 53 -> red
+put 46 -> green
+put 18 -> blue
+put 23 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 48 -> red
+put 43 -> green
+put 16 -> blue
+put 23 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 46 -> green
+put 20 -> blue
+put 23 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 73 -> green
+put 65 -> blue
+put 23 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 98 -> red
+put 93 -> green
+put 88 -> blue
+put 23 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 86 -> red
+put 81 -> green
+put 74 -> blue
+put 23 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 120 -> red
+put 118 -> green
+put 113 -> blue
+put 23 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 124 -> red
+put 123 -> green
+put 120 -> blue
+put 23 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 123 -> red
+put 121 -> green
+put 118 -> blue
+put 23 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 124 -> red
+put 128 -> green
+put 121 -> blue
+put 23 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 155 -> red
+put 157 -> green
+put 154 -> blue
+put 23 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 145 -> red
+put 146 -> green
+put 144 -> blue
+put 23 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 111 -> red
+put 112 -> green
+put 110 -> blue
+put 23 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 118 -> red
+put 120 -> green
+put 117 -> blue
+put 23 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 138 -> red
+put 138 -> green
+put 137 -> blue
+put 23 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 123 -> red
+put 123 -> green
+put 122 -> blue
+put 23 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 132 -> red
+put 132 -> green
+put 132 -> blue
+put 23 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 115 -> red
+put 116 -> green
+put 115 -> blue
+put 23 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 108 -> red
+put 111 -> green
+put 107 -> blue
+put 23 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 128 -> red
+put 129 -> green
+put 127 -> blue
+put 23 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 109 -> red
+put 110 -> green
+put 108 -> blue
+put 22 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 121 -> red
+put 123 -> green
+put 121 -> blue
+put 22 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 128 -> red
+put 130 -> green
+put 127 -> blue
+put 22 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 21 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 20 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 107 -> red
+put 110 -> green
+put 106 -> blue
+put 22 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 85 -> red
+put 91 -> green
+put 84 -> blue
+put 22 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 113 -> red
+put 117 -> green
+put 112 -> blue
+put 22 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 63 -> green
+put 42 -> blue
+put 22 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 78 -> green
+put 65 -> blue
+put 22 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 86 -> red
+put 94 -> green
+put 84 -> blue
+put 22 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 95 -> red
+put 105 -> green
+put 93 -> blue
+put 22 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 52 -> green
+put 10 -> blue
+put 22 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 55 -> green
+put 3 -> blue
+put 22 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 57 -> green
+put 3 -> blue
+put 22 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 56 -> green
+put 3 -> blue
+put 22 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 51 -> green
+put 3 -> blue
+put 22 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 60 -> green
+put 4 -> blue
+put 22 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 21 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 46 -> green
+put 4 -> blue
+put 22 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 77 -> green
+put 20 -> blue
+put 22 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 87 -> green
+put 25 -> blue
+put 22 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 46 -> red
+put 86 -> green
+put 27 -> blue
+put 22 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 62 -> red
+put 47 -> green
+put 19 -> blue
+put 22 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 50 -> red
+put 39 -> green
+put 15 -> blue
+put 22 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 31 -> green
+put 14 -> blue
+put 22 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 85 -> red
+put 82 -> green
+put 77 -> blue
+put 22 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 87 -> red
+put 82 -> green
+put 76 -> blue
+put 22 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 91 -> red
+put 87 -> green
+put 83 -> blue
+put 22 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 84 -> red
+put 80 -> green
+put 75 -> blue
+put 22 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 104 -> red
+put 100 -> green
+put 96 -> blue
+put 22 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 94 -> green
+put 90 -> blue
+put 22 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 89 -> red
+put 102 -> green
+put 85 -> blue
+put 22 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 74 -> red
+put 86 -> green
+put 71 -> blue
+put 22 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 109 -> green
+put 97 -> blue
+put 22 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 100 -> red
+put 107 -> green
+put 97 -> blue
+put 22 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 84 -> green
+put 70 -> blue
+put 22 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 123 -> red
+put 126 -> green
+put 122 -> blue
+put 22 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 134 -> red
+put 133 -> green
+put 133 -> blue
+put 22 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 130 -> red
+put 130 -> green
+put 129 -> blue
+put 22 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 129 -> red
+put 131 -> green
+put 129 -> blue
+put 22 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 105 -> red
+put 110 -> green
+put 104 -> blue
+put 22 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 125 -> red
+put 125 -> green
+put 124 -> blue
+put 22 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 102 -> red
+put 107 -> green
+put 101 -> blue
+put 22 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 115 -> red
+put 118 -> green
+put 114 -> blue
+put 21 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 98 -> red
+put 101 -> green
+put 97 -> blue
+put 21 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 108 -> red
+put 111 -> green
+put 108 -> blue
+put 21 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 106 -> red
+put 109 -> green
+put 105 -> blue
+put 21 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 93 -> red
+put 98 -> green
+put 93 -> blue
+put 21 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 106 -> red
+put 112 -> green
+put 105 -> blue
+put 21 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 48 -> green
+put 18 -> blue
+put 21 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 55 -> green
+put 18 -> blue
+put 21 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 60 -> green
+put 31 -> blue
+put 21 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 65 -> red
+put 86 -> green
+put 63 -> blue
+put 21 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 69 -> green
+put 39 -> blue
+put 21 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 67 -> green
+put 39 -> blue
+put 21 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 74 -> green
+put 39 -> blue
+put 21 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 67 -> green
+put 31 -> blue
+put 21 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 82 -> green
+put 53 -> blue
+put 21 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 60 -> red
+put 85 -> green
+put 57 -> blue
+put 21 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 59 -> green
+put 3 -> blue
+put 21 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 62 -> green
+put 4 -> blue
+put 21 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 15 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 91 -> green
+put 27 -> blue
+put 21 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 85 -> green
+put 24 -> blue
+put 21 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 84 -> green
+put 26 -> blue
+put 21 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 86 -> green
+put 27 -> blue
+put 21 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 41 -> green
+put 16 -> blue
+put 21 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 40 -> green
+put 17 -> blue
+put 21 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 19 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 17 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 38 -> green
+put 16 -> blue
+put 21 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 35 -> green
+put 15 -> blue
+put 21 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 18 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 46 -> red
+put 35 -> green
+put 15 -> blue
+put 21 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 36 -> green
+put 15 -> blue
+put 21 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 35 -> green
+put 15 -> blue
+put 21 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 38 -> green
+put 16 -> blue
+put 21 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 71 -> green
+put 23 -> blue
+put 21 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 67 -> green
+put 22 -> blue
+put 21 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 56 -> green
+put 21 -> blue
+put 21 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 67 -> green
+put 24 -> blue
+put 21 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 56 -> green
+put 21 -> blue
+put 21 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 28 -> green
+put 23 -> blue
+put 21 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 33 -> green
+put 30 -> blue
+put 21 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 60 -> green
+put 36 -> blue
+put 21 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 51 -> green
+put 32 -> blue
+put 21 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 58 -> green
+put 53 -> blue
+put 21 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 52 -> green
+put 33 -> blue
+put 21 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 39 -> green
+put 31 -> blue
+put 21 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 51 -> green
+put 33 -> blue
+put 21 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 116 -> red
+put 118 -> green
+put 115 -> blue
+put 20 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 150 -> red
+put 152 -> green
+put 149 -> blue
+put 20 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 118 -> red
+put 121 -> green
+put 117 -> blue
+put 20 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 60 -> red
+put 67 -> green
+put 59 -> blue
+put 20 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 107 -> red
+put 109 -> green
+put 106 -> blue
+put 20 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 71 -> green
+put 66 -> blue
+put 20 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 77 -> red
+put 81 -> green
+put 75 -> blue
+put 20 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 119 -> red
+put 123 -> green
+put 118 -> blue
+put 20 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 19 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 91 -> red
+put 98 -> green
+put 89 -> blue
+put 20 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 112 -> red
+put 118 -> green
+put 111 -> blue
+put 20 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 68 -> green
+put 31 -> blue
+put 20 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 70 -> red
+put 84 -> green
+put 67 -> blue
+put 20 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 77 -> red
+put 85 -> green
+put 76 -> blue
+put 20 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 98 -> red
+put 113 -> green
+put 96 -> blue
+put 20 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 62 -> red
+put 82 -> green
+put 59 -> blue
+put 20 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 78 -> red
+put 92 -> green
+put 76 -> blue
+put 20 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 17 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 69 -> red
+put 87 -> green
+put 66 -> blue
+put 20 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 67 -> green
+put 4 -> blue
+put 20 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 62 -> green
+put 3 -> blue
+put 20 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 85 -> green
+put 22 -> blue
+put 20 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 84 -> green
+put 25 -> blue
+put 20 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 93 -> green
+put 29 -> blue
+put 20 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 87 -> green
+put 28 -> blue
+put 20 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 44 -> green
+put 19 -> blue
+put 20 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 62 -> red
+put 47 -> green
+put 21 -> blue
+put 20 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 61 -> red
+put 45 -> green
+put 20 -> blue
+put 20 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 41 -> green
+put 17 -> blue
+put 20 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 48 -> red
+put 38 -> green
+put 15 -> blue
+put 20 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 48 -> red
+put 39 -> green
+put 16 -> blue
+put 20 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 41 -> green
+put 17 -> blue
+put 20 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 43 -> green
+put 16 -> blue
+put 20 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 71 -> green
+put 24 -> blue
+put 20 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 72 -> green
+put 24 -> blue
+put 20 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 76 -> green
+put 24 -> blue
+put 20 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 73 -> green
+put 24 -> blue
+put 20 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 52 -> green
+put 22 -> blue
+put 20 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 29 -> green
+put 24 -> blue
+put 20 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 93 -> red
+put 92 -> green
+put 91 -> blue
+put 20 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 130 -> red
+put 133 -> green
+put 129 -> blue
+put 20 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 125 -> red
+put 130 -> green
+put 125 -> blue
+put 20 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 154 -> red
+put 156 -> green
+put 153 -> blue
+put 20 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 119 -> red
+put 123 -> green
+put 119 -> blue
+put 20 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 129 -> red
+put 133 -> green
+put 129 -> blue
+put 20 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 141 -> red
+put 144 -> green
+put 141 -> blue
+put 20 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 89 -> red
+put 93 -> green
+put 88 -> blue
+put 19 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 112 -> red
+put 115 -> green
+put 112 -> blue
+put 19 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 97 -> red
+put 100 -> green
+put 97 -> blue
+put 19 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 110 -> red
+put 114 -> green
+put 110 -> blue
+put 19 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 121 -> red
+put 126 -> green
+put 121 -> blue
+put 19 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 94 -> red
+put 99 -> green
+put 92 -> blue
+put 19 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 100 -> red
+put 108 -> green
+put 98 -> blue
+put 19 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 123 -> red
+put 128 -> green
+put 122 -> blue
+put 19 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 93 -> red
+put 99 -> green
+put 92 -> blue
+put 19 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 46 -> green
+put 16 -> blue
+put 19 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 51 -> green
+put 17 -> blue
+put 19 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 17 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 60 -> green
+put 20 -> blue
+put 19 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 17 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 15 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 44 -> green
+put 15 -> blue
+put 19 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 40 -> green
+put 2 -> blue
+put 19 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 35 -> green
+put 4 -> blue
+put 19 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 33 -> green
+put 2 -> blue
+put 19 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 47 -> green
+put 4 -> blue
+put 19 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 76 -> green
+put 21 -> blue
+put 19 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 67 -> green
+put 18 -> blue
+put 19 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 68 -> green
+put 20 -> blue
+put 19 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 67 -> green
+put 18 -> blue
+put 19 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 78 -> green
+put 24 -> blue
+put 19 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 92 -> green
+put 28 -> blue
+put 19 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 94 -> green
+put 29 -> blue
+put 19 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 86 -> green
+put 27 -> blue
+put 19 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 54 -> red
+put 42 -> green
+put 18 -> blue
+put 19 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 53 -> red
+put 41 -> green
+put 17 -> blue
+put 19 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 45 -> green
+put 19 -> blue
+put 19 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 47 -> green
+put 20 -> blue
+put 19 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 43 -> green
+put 17 -> blue
+put 19 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 38 -> green
+put 15 -> blue
+put 19 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 28 -> green
+put 11 -> blue
+put 19 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 52 -> green
+put 18 -> blue
+put 19 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 75 -> green
+put 24 -> blue
+put 19 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 75 -> green
+put 25 -> blue
+put 19 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 18 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 62 -> green
+put 22 -> blue
+put 19 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 32 -> green
+put 19 -> blue
+put 19 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 23 -> green
+put 19 -> blue
+put 19 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 23 -> green
+put 18 -> blue
+put 19 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 59 -> red
+put 70 -> green
+put 56 -> blue
+put 19 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 66 -> green
+put 50 -> blue
+put 19 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 54 -> green
+put 49 -> blue
+put 19 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 74 -> red
+put 82 -> green
+put 73 -> blue
+put 19 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 67 -> green
+put 55 -> blue
+put 19 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 62 -> red
+put 74 -> green
+put 61 -> blue
+put 19 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 90 -> red
+put 94 -> green
+put 89 -> blue
+put 18 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 101 -> red
+put 105 -> green
+put 100 -> blue
+put 18 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 123 -> red
+put 127 -> green
+put 122 -> blue
+put 18 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 129 -> red
+put 131 -> green
+put 128 -> blue
+put 18 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 136 -> red
+put 139 -> green
+put 135 -> blue
+put 18 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 118 -> red
+put 122 -> green
+put 117 -> blue
+put 18 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 127 -> red
+put 131 -> green
+put 126 -> blue
+put 18 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 101 -> red
+put 112 -> green
+put 99 -> blue
+put 18 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 80 -> red
+put 93 -> green
+put 78 -> blue
+put 18 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 86 -> red
+put 106 -> green
+put 83 -> blue
+put 18 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 92 -> red
+put 107 -> green
+put 90 -> blue
+put 18 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 120 -> red
+put 133 -> green
+put 118 -> blue
+put 18 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 61 -> red
+put 77 -> green
+put 58 -> blue
+put 18 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 29 -> green
+put 1 -> blue
+put 18 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 23 -> green
+put 2 -> blue
+put 18 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 29 -> green
+put 3 -> blue
+put 18 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 93 -> green
+put 26 -> blue
+put 18 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 89 -> green
+put 27 -> blue
+put 18 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 61 -> red
+put 86 -> green
+put 37 -> blue
+put 18 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 68 -> red
+put 77 -> green
+put 36 -> blue
+put 18 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 79 -> green
+put 29 -> blue
+put 18 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 81 -> green
+put 26 -> blue
+put 18 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 70 -> green
+put 23 -> blue
+put 18 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 76 -> green
+put 24 -> blue
+put 18 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 66 -> green
+put 21 -> blue
+put 18 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 61 -> red
+put 46 -> green
+put 20 -> blue
+put 18 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 42 -> green
+put 18 -> blue
+put 18 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 59 -> red
+put 44 -> green
+put 20 -> blue
+put 18 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 37 -> green
+put 16 -> blue
+put 18 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 35 -> green
+put 15 -> blue
+put 18 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 31 -> green
+put 12 -> blue
+put 18 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 61 -> green
+put 21 -> blue
+put 18 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 70 -> green
+put 23 -> blue
+put 18 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 72 -> green
+put 23 -> blue
+put 18 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 71 -> green
+put 24 -> blue
+put 18 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 61 -> green
+put 21 -> blue
+put 18 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 52 -> green
+put 20 -> blue
+put 18 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 46 -> green
+put 16 -> blue
+put 18 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 49 -> green
+put 16 -> blue
+put 18 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 11 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 53 -> green
+put 17 -> blue
+put 18 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 17 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 39 -> green
+put 13 -> blue
+put 18 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 34 -> green
+put 14 -> blue
+put 18 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 34 -> green
+put 13 -> blue
+put 18 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 46 -> green
+put 15 -> blue
+put 18 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 83 -> red
+put 90 -> green
+put 82 -> blue
+put 17 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 55 -> green
+put 43 -> blue
+put 17 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 76 -> red
+put 80 -> green
+put 75 -> blue
+put 17 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 76 -> red
+put 82 -> green
+put 75 -> blue
+put 17 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 76 -> red
+put 83 -> green
+put 75 -> blue
+put 17 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 79 -> red
+put 100 -> green
+put 76 -> blue
+put 17 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 71 -> red
+put 99 -> green
+put 67 -> blue
+put 17 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 64 -> green
+put 20 -> blue
+put 17 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 78 -> green
+put 25 -> blue
+put 17 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 85 -> green
+put 26 -> blue
+put 17 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 73 -> green
+put 22 -> blue
+put 17 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 85 -> green
+put 21 -> blue
+put 17 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 76 -> green
+put 20 -> blue
+put 17 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 70 -> green
+put 17 -> blue
+put 17 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 63 -> green
+put 6 -> blue
+put 17 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 100 -> green
+put 24 -> blue
+put 17 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 91 -> green
+put 22 -> blue
+put 17 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 103 -> green
+put 35 -> blue
+put 17 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 100 -> green
+put 38 -> blue
+put 17 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 64 -> red
+put 79 -> green
+put 35 -> blue
+put 17 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 68 -> red
+put 61 -> green
+put 38 -> blue
+put 17 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 49 -> green
+put 29 -> blue
+put 17 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 47 -> green
+put 22 -> blue
+put 17 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 53 -> red
+put 47 -> green
+put 28 -> blue
+put 17 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 49 -> green
+put 28 -> blue
+put 17 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 40 -> green
+put 22 -> blue
+put 17 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 50 -> red
+put 39 -> green
+put 18 -> blue
+put 17 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 40 -> green
+put 17 -> blue
+put 17 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 48 -> red
+put 37 -> green
+put 16 -> blue
+put 17 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 32 -> green
+put 14 -> blue
+put 17 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 32 -> green
+put 13 -> blue
+put 17 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 52 -> green
+put 17 -> blue
+put 17 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 57 -> green
+put 19 -> blue
+put 17 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 15 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 59 -> green
+put 20 -> blue
+put 17 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 61 -> green
+put 20 -> blue
+put 17 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 63 -> green
+put 21 -> blue
+put 17 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 65 -> green
+put 21 -> blue
+put 17 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 68 -> green
+put 22 -> blue
+put 17 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 66 -> green
+put 22 -> blue
+put 17 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 64 -> green
+put 21 -> blue
+put 17 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 16 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 45 -> green
+put 15 -> blue
+put 17 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 49 -> green
+put 16 -> blue
+put 17 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 127 -> red
+put 130 -> green
+put 126 -> blue
+put 16 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 117 -> red
+put 119 -> green
+put 117 -> blue
+put 16 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 119 -> red
+put 124 -> green
+put 117 -> blue
+put 16 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 89 -> red
+put 95 -> green
+put 88 -> blue
+put 16 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 100 -> red
+put 105 -> green
+put 99 -> blue
+put 16 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 86 -> red
+put 99 -> green
+put 83 -> blue
+put 16 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 138 -> red
+put 143 -> green
+put 137 -> blue
+put 16 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 111 -> red
+put 121 -> green
+put 109 -> blue
+put 16 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 96 -> red
+put 111 -> green
+put 94 -> blue
+put 16 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 83 -> red
+put 98 -> green
+put 81 -> blue
+put 16 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 82 -> red
+put 95 -> green
+put 80 -> blue
+put 16 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 96 -> red
+put 112 -> green
+put 94 -> blue
+put 16 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 70 -> red
+put 94 -> green
+put 66 -> blue
+put 16 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 115 -> red
+put 129 -> green
+put 113 -> blue
+put 16 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 92 -> red
+put 113 -> green
+put 88 -> blue
+put 16 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 100 -> green
+put 26 -> blue
+put 16 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 85 -> green
+put 21 -> blue
+put 16 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 65 -> green
+put 10 -> blue
+put 16 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 98 -> green
+put 31 -> blue
+put 16 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 102 -> green
+put 31 -> blue
+put 16 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 58 -> red
+put 101 -> green
+put 35 -> blue
+put 16 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 79 -> red
+put 57 -> green
+put 43 -> blue
+put 16 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 71 -> red
+put 53 -> green
+put 41 -> blue
+put 16 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 65 -> red
+put 46 -> green
+put 33 -> blue
+put 16 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 77 -> red
+put 55 -> green
+put 40 -> blue
+put 16 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 58 -> green
+put 43 -> blue
+put 16 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 72 -> red
+put 51 -> green
+put 37 -> blue
+put 16 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 85 -> red
+put 64 -> green
+put 54 -> blue
+put 16 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 64 -> red
+put 45 -> green
+put 33 -> blue
+put 16 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 72 -> red
+put 51 -> green
+put 38 -> blue
+put 16 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 70 -> red
+put 50 -> green
+put 37 -> blue
+put 16 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 63 -> red
+put 45 -> green
+put 33 -> blue
+put 16 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 62 -> green
+put 20 -> blue
+put 16 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 15 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 65 -> green
+put 21 -> blue
+put 16 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 69 -> green
+put 23 -> blue
+put 16 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 54 -> green
+put 18 -> blue
+put 16 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 64 -> red
+put 70 -> green
+put 63 -> blue
+put 15 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 54 -> red
+put 65 -> green
+put 53 -> blue
+put 15 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 64 -> red
+put 77 -> green
+put 62 -> blue
+put 15 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 67 -> green
+put 40 -> blue
+put 15 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 81 -> green
+put 72 -> blue
+put 15 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 94 -> red
+put 108 -> green
+put 93 -> blue
+put 15 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 73 -> green
+put 40 -> blue
+put 15 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 75 -> green
+put 55 -> blue
+put 15 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 65 -> red
+put 83 -> green
+put 63 -> blue
+put 15 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 71 -> green
+put 5 -> blue
+put 15 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 57 -> green
+put 6 -> blue
+put 15 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 76 -> green
+put 12 -> blue
+put 15 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 66 -> green
+put 5 -> blue
+put 15 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 85 -> green
+put 20 -> blue
+put 15 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 73 -> green
+put 16 -> blue
+put 15 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 85 -> green
+put 21 -> blue
+put 15 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 60 -> green
+put 9 -> blue
+put 15 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 71 -> green
+put 17 -> blue
+put 15 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 92 -> green
+put 27 -> blue
+put 15 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 110 -> green
+put 33 -> blue
+put 15 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 97 -> green
+put 32 -> blue
+put 15 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 48 -> green
+put 34 -> blue
+put 15 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 59 -> red
+put 42 -> green
+put 31 -> blue
+put 15 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 68 -> red
+put 48 -> green
+put 35 -> blue
+put 15 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 77 -> red
+put 58 -> green
+put 48 -> blue
+put 15 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 76 -> red
+put 54 -> green
+put 40 -> blue
+put 15 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 62 -> red
+put 43 -> green
+put 32 -> blue
+put 15 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 78 -> red
+put 56 -> green
+put 42 -> blue
+put 15 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 62 -> red
+put 44 -> green
+put 33 -> blue
+put 15 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 61 -> red
+put 43 -> green
+put 32 -> blue
+put 15 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 69 -> red
+put 50 -> green
+put 37 -> blue
+put 15 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 37 -> green
+put 27 -> blue
+put 15 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 40 -> green
+put 13 -> blue
+put 15 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 71 -> green
+put 23 -> blue
+put 15 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 73 -> green
+put 24 -> blue
+put 15 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 71 -> green
+put 23 -> blue
+put 15 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 67 -> green
+put 22 -> blue
+put 15 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 67 -> green
+put 22 -> blue
+put 15 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 66 -> green
+put 21 -> blue
+put 15 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 69 -> green
+put 22 -> blue
+put 15 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 58 -> green
+put 19 -> blue
+put 15 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 59 -> green
+put 19 -> blue
+put 15 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 58 -> green
+put 19 -> blue
+put 15 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 14 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 11 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 37 -> green
+put 5 -> blue
+put 14 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 44 -> green
+put 4 -> blue
+put 14 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 56 -> green
+put 4 -> blue
+put 14 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 61 -> green
+put 4 -> blue
+put 14 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 59 -> green
+put 4 -> blue
+put 14 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 56 -> green
+put 5 -> blue
+put 14 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 47 -> green
+put 5 -> blue
+put 14 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 65 -> green
+put 4 -> blue
+put 14 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 60 -> green
+put 6 -> blue
+put 14 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 57 -> green
+put 4 -> blue
+put 14 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 43 -> green
+put 5 -> blue
+put 14 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 97 -> green
+put 28 -> blue
+put 14 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 102 -> green
+put 30 -> blue
+put 14 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 74 -> green
+put 17 -> blue
+put 14 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 71 -> green
+put 17 -> blue
+put 14 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 91 -> green
+put 27 -> blue
+put 14 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 102 -> green
+put 31 -> blue
+put 14 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 106 -> green
+put 32 -> blue
+put 14 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 86 -> green
+put 29 -> blue
+put 14 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 54 -> red
+put 75 -> green
+put 31 -> blue
+put 14 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 87 -> red
+put 40 -> green
+put 27 -> blue
+put 14 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 48 -> red
+put 72 -> green
+put 28 -> blue
+put 14 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 60 -> red
+put 53 -> green
+put 32 -> blue
+put 14 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 66 -> red
+put 50 -> green
+put 42 -> blue
+put 14 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 60 -> red
+put 42 -> green
+put 31 -> blue
+put 14 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 53 -> red
+put 37 -> green
+put 28 -> blue
+put 14 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 38 -> green
+put 33 -> blue
+put 14 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 40 -> green
+put 30 -> blue
+put 14 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 33 -> green
+put 25 -> blue
+put 14 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 31 -> green
+put 12 -> blue
+put 14 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 80 -> green
+put 26 -> blue
+put 14 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 72 -> green
+put 24 -> blue
+put 14 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 62 -> green
+put 20 -> blue
+put 14 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 42 -> green
+put 3 -> blue
+put 13 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 40 -> green
+put 3 -> blue
+put 13 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 50 -> green
+put 3 -> blue
+put 13 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 56 -> green
+put 3 -> blue
+put 13 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 64 -> green
+put 5 -> blue
+put 13 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 67 -> green
+put 6 -> blue
+put 13 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 67 -> green
+put 5 -> blue
+put 13 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 43 -> green
+put 3 -> blue
+put 13 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 28 -> green
+put 2 -> blue
+put 13 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 51 -> green
+put 6 -> blue
+put 13 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 49 -> green
+put 3 -> blue
+put 13 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 66 -> green
+put 17 -> blue
+put 13 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 67 -> green
+put 16 -> blue
+put 13 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 69 -> green
+put 15 -> blue
+put 13 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 75 -> green
+put 18 -> blue
+put 13 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 46 -> red
+put 102 -> green
+put 32 -> blue
+put 13 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 101 -> green
+put 32 -> blue
+put 13 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 99 -> green
+put 31 -> blue
+put 13 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 83 -> green
+put 27 -> blue
+put 13 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 83 -> green
+put 28 -> blue
+put 13 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 88 -> green
+put 28 -> blue
+put 13 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 48 -> red
+put 54 -> green
+put 27 -> blue
+put 13 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 48 -> green
+put 35 -> blue
+put 13 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 48 -> green
+put 36 -> blue
+put 13 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 41 -> green
+put 30 -> blue
+put 13 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 63 -> red
+put 45 -> green
+put 34 -> blue
+put 13 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 54 -> red
+put 38 -> green
+put 28 -> blue
+put 13 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 12 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 53 -> red
+put 38 -> green
+put 28 -> blue
+put 13 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 32 -> green
+put 24 -> blue
+put 13 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 30 -> green
+put 15 -> blue
+put 13 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 41 -> green
+put 14 -> blue
+put 13 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 78 -> green
+put 25 -> blue
+put 13 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 78 -> green
+put 26 -> blue
+put 13 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 53 -> green
+put 4 -> blue
+put 12 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 26 -> green
+put 2 -> blue
+put 12 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 53 -> green
+put 7 -> blue
+put 12 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 50 -> green
+put 4 -> blue
+put 12 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 20 -> green
+put 2 -> blue
+put 12 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 20 -> green
+put 2 -> blue
+put 12 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 20 -> green
+put 1 -> blue
+put 12 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 33 -> green
+put 2 -> blue
+put 12 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 41 -> green
+put 3 -> blue
+put 12 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 42 -> green
+put 4 -> blue
+put 12 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 44 -> green
+put 7 -> blue
+put 12 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 54 -> green
+put 11 -> blue
+put 12 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 82 -> green
+put 22 -> blue
+put 12 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 75 -> green
+put 21 -> blue
+put 12 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 92 -> green
+put 29 -> blue
+put 12 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 11 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 87 -> green
+put 28 -> blue
+put 12 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 87 -> green
+put 27 -> blue
+put 12 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 97 -> green
+put 31 -> blue
+put 12 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 80 -> green
+put 25 -> blue
+put 12 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 58 -> green
+put 25 -> blue
+put 12 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 40 -> green
+put 29 -> blue
+put 12 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 64 -> red
+put 46 -> green
+put 34 -> blue
+put 12 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 37 -> green
+put 29 -> blue
+put 12 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 51 -> red
+put 36 -> green
+put 27 -> blue
+put 12 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 55 -> red
+put 39 -> green
+put 29 -> blue
+put 12 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 33 -> green
+put 27 -> blue
+put 12 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 25 -> green
+put 19 -> blue
+put 12 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 23 -> green
+put 14 -> blue
+put 12 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 35 -> green
+put 14 -> blue
+put 12 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 52 -> green
+put 17 -> blue
+put 12 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 56 -> green
+put 19 -> blue
+put 12 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 54 -> green
+put 17 -> blue
+put 12 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 54 -> green
+put 17 -> blue
+put 12 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 46 -> green
+put 3 -> blue
+put 11 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 49 -> green
+put 7 -> blue
+put 11 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 29 -> green
+put 2 -> blue
+put 11 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 36 -> green
+put 3 -> blue
+put 11 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 32 -> green
+put 5 -> blue
+put 11 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 22 -> green
+put 2 -> blue
+put 11 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 38 -> green
+put 5 -> blue
+put 11 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 42 -> green
+put 6 -> blue
+put 11 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 27 -> green
+put 3 -> blue
+put 11 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 30 -> green
+put 4 -> blue
+put 11 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 28 -> green
+put 3 -> blue
+put 11 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 36 -> green
+put 2 -> blue
+put 11 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 100 -> green
+put 30 -> blue
+put 11 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 71 -> green
+put 21 -> blue
+put 11 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 90 -> green
+put 28 -> blue
+put 11 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 76 -> green
+put 22 -> blue
+put 11 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 89 -> green
+put 28 -> blue
+put 11 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 98 -> green
+put 31 -> blue
+put 11 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 94 -> green
+put 30 -> blue
+put 11 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 83 -> green
+put 26 -> blue
+put 11 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 63 -> green
+put 26 -> blue
+put 11 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 34 -> green
+put 26 -> blue
+put 11 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 35 -> green
+put 26 -> blue
+put 11 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 54 -> red
+put 39 -> green
+put 29 -> blue
+put 11 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 31 -> green
+put 27 -> blue
+put 11 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 31 -> green
+put 23 -> blue
+put 11 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 30 -> green
+put 22 -> blue
+put 11 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 30 -> green
+put 26 -> blue
+put 11 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 21 -> green
+put 16 -> blue
+put 11 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 28 -> green
+put 23 -> blue
+put 11 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 27 -> green
+put 18 -> blue
+put 11 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 56 -> green
+put 19 -> blue
+put 11 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 41 -> green
+put 19 -> blue
+put 11 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 50 -> green
+put 16 -> blue
+put 11 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 36 -> green
+put 17 -> blue
+put 11 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 36 -> green
+put 15 -> blue
+put 11 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 39 -> green
+put 13 -> blue
+put 11 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 40 -> green
+put 13 -> blue
+put 11 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 41 -> green
+put 13 -> blue
+put 11 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 10 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 36 -> green
+put 12 -> blue
+put 11 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 24 -> green
+put 1 -> blue
+put 10 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 38 -> green
+put 2 -> blue
+put 10 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 29 -> green
+put 4 -> blue
+put 10 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 31 -> green
+put 3 -> blue
+put 10 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 27 -> green
+put 2 -> blue
+put 10 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 35 -> green
+put 3 -> blue
+put 10 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 30 -> green
+put 3 -> blue
+put 10 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 38 -> green
+put 8 -> blue
+put 10 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 32 -> green
+put 2 -> blue
+put 10 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 41 -> green
+put 7 -> blue
+put 10 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 98 -> green
+put 30 -> blue
+put 10 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 85 -> green
+put 26 -> blue
+put 10 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 85 -> green
+put 27 -> blue
+put 10 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 90 -> green
+put 29 -> blue
+put 10 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 91 -> green
+put 29 -> blue
+put 10 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 93 -> green
+put 29 -> blue
+put 10 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 79 -> green
+put 25 -> blue
+put 10 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 76 -> green
+put 26 -> blue
+put 10 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 59 -> green
+put 26 -> blue
+put 10 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 45 -> green
+put 22 -> blue
+put 10 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 37 -> green
+put 24 -> blue
+put 10 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 37 -> green
+put 24 -> blue
+put 10 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 27 -> green
+put 20 -> blue
+put 10 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 9 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 28 -> green
+put 21 -> blue
+put 10 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 27 -> green
+put 21 -> blue
+put 10 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 20 -> green
+put 15 -> blue
+put 10 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 41 -> red
+put 29 -> green
+put 22 -> blue
+put 10 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 29 -> green
+put 22 -> blue
+put 10 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 44 -> red
+put 39 -> green
+put 30 -> blue
+put 10 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 41 -> green
+put 41 -> blue
+put 10 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 42 -> green
+put 19 -> blue
+put 10 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 37 -> green
+put 16 -> blue
+put 10 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 42 -> green
+put 15 -> blue
+put 10 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 24 -> green
+put 17 -> blue
+put 10 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 40 -> green
+put 14 -> blue
+put 10 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 35 -> green
+put 13 -> blue
+put 10 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 37 -> green
+put 12 -> blue
+put 10 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 30 -> green
+put 2 -> blue
+put 9 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 25 -> green
+put 2 -> blue
+put 9 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 26 -> green
+put 13 -> blue
+put 9 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 31 -> green
+put 6 -> blue
+put 9 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 23 -> green
+put 11 -> blue
+put 9 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 3 -> red
+put 13 -> green
+put 1 -> blue
+put 9 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 37 -> green
+put 2 -> blue
+put 9 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 23 -> green
+put 3 -> blue
+put 9 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 37 -> green
+put 3 -> blue
+put 9 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 36 -> green
+put 6 -> blue
+put 9 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 34 -> green
+put 4 -> blue
+put 9 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 51 -> green
+put 11 -> blue
+put 9 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 86 -> green
+put 26 -> blue
+put 9 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 77 -> green
+put 25 -> blue
+put 9 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 75 -> green
+put 24 -> blue
+put 9 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 53 -> green
+put 17 -> blue
+put 9 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 8 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 16 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 48 -> green
+put 16 -> blue
+put 9 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 35 -> green
+put 14 -> blue
+put 9 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 27 -> green
+put 12 -> blue
+put 9 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 22 -> green
+put 17 -> blue
+put 9 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 37 -> green
+put 28 -> blue
+put 9 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 54 -> red
+put 38 -> green
+put 29 -> blue
+put 9 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 62 -> red
+put 44 -> green
+put 34 -> blue
+put 9 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 49 -> red
+put 39 -> green
+put 27 -> blue
+put 9 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 34 -> green
+put 20 -> blue
+put 9 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 28 -> green
+put 21 -> blue
+put 9 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 23 -> green
+put 17 -> blue
+put 9 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 23 -> green
+put 16 -> blue
+put 9 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 32 -> green
+put 11 -> blue
+put 9 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 28 -> green
+put 13 -> blue
+put 9 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 33 -> green
+put 12 -> blue
+put 9 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 33 -> green
+put 12 -> blue
+put 9 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 26 -> green
+put 3 -> blue
+put 8 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 20 -> green
+put 3 -> blue
+put 8 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 27 -> green
+put 16 -> blue
+put 8 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 28 -> green
+put 14 -> blue
+put 8 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 21 -> green
+put 7 -> blue
+put 8 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 25 -> green
+put 15 -> blue
+put 8 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 15 -> green
+put 3 -> blue
+put 8 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 25 -> green
+put 4 -> blue
+put 8 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 28 -> green
+put 4 -> blue
+put 8 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 36 -> green
+put 3 -> blue
+put 8 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 29 -> green
+put 6 -> blue
+put 8 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 28 -> green
+put 2 -> blue
+put 8 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 41 -> green
+put 9 -> blue
+put 8 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 82 -> green
+put 26 -> blue
+put 8 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 78 -> green
+put 24 -> blue
+put 8 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 40 -> red
+put 90 -> green
+put 29 -> blue
+put 8 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 89 -> green
+put 28 -> blue
+put 8 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 80 -> green
+put 26 -> blue
+put 8 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 76 -> green
+put 25 -> blue
+put 8 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 7 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 44 -> green
+put 14 -> blue
+put 8 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 38 -> green
+put 14 -> blue
+put 8 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 22 -> green
+put 17 -> blue
+put 8 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 31 -> green
+put 30 -> blue
+put 8 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 71 -> red
+put 76 -> green
+put 93 -> blue
+put 8 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 65 -> red
+put 84 -> green
+put 112 -> blue
+put 8 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 50 -> red
+put 44 -> green
+put 49 -> blue
+put 8 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 45 -> red
+put 35 -> green
+put 32 -> blue
+put 8 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 48 -> red
+put 35 -> green
+put 26 -> blue
+put 8 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 27 -> green
+put 20 -> blue
+put 8 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 34 -> red
+put 24 -> green
+put 18 -> blue
+put 8 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 22 -> green
+put 16 -> blue
+put 8 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 19 -> green
+put 14 -> blue
+put 8 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 18 -> green
+put 13 -> blue
+put 8 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 21 -> green
+put 11 -> blue
+put 8 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 24 -> green
+put 23 -> blue
+put 8 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 35 -> green
+put 3 -> blue
+put 7 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 25 -> green
+put 17 -> blue
+put 7 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 24 -> green
+put 13 -> blue
+put 7 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 29 -> green
+put 12 -> blue
+put 7 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 31 -> green
+put 3 -> blue
+put 7 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 22 -> green
+put 1 -> blue
+put 7 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 22 -> green
+put 3 -> blue
+put 7 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 30 -> green
+put 6 -> blue
+put 7 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 32 -> green
+put 3 -> blue
+put 7 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 37 -> green
+put 9 -> blue
+put 7 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 27 -> green
+put 3 -> blue
+put 7 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 46 -> green
+put 13 -> blue
+put 7 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 63 -> green
+put 20 -> blue
+put 7 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 38 -> red
+put 86 -> green
+put 28 -> blue
+put 7 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 83 -> green
+put 27 -> blue
+put 7 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 79 -> green
+put 26 -> blue
+put 7 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 51 -> green
+put 17 -> blue
+put 7 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 32 -> green
+put 38 -> blue
+put 7 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 66 -> red
+put 82 -> green
+put 110 -> blue
+put 7 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 91 -> red
+put 102 -> green
+put 124 -> blue
+put 7 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 87 -> red
+put 108 -> green
+put 139 -> blue
+put 7 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 69 -> red
+put 97 -> green
+put 133 -> blue
+put 7 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 65 -> red
+put 75 -> green
+put 95 -> blue
+put 7 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 42 -> green
+put 44 -> blue
+put 7 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 26 -> green
+put 19 -> blue
+put 7 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 30 -> green
+put 23 -> blue
+put 7 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 22 -> green
+put 17 -> blue
+put 7 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 6 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 25 -> green
+put 18 -> blue
+put 7 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 19 -> green
+put 17 -> blue
+put 7 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 23 -> green
+put 3 -> blue
+put 6 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 16 -> green
+put 4 -> blue
+put 6 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 30 -> green
+put 3 -> blue
+put 6 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 23 -> green
+put 5 -> blue
+put 6 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 23 -> green
+put 2 -> blue
+put 6 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 25 -> green
+put 3 -> blue
+put 6 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 5 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 28 -> green
+put 4 -> blue
+put 6 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 36 -> green
+put 10 -> blue
+put 6 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 33 -> green
+put 6 -> blue
+put 6 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 35 -> green
+put 8 -> blue
+put 6 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 38 -> green
+put 9 -> blue
+put 6 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 51 -> green
+put 16 -> blue
+put 6 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 47 -> green
+put 15 -> blue
+put 6 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 74 -> green
+put 24 -> blue
+put 6 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 69 -> green
+put 22 -> blue
+put 6 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 56 -> green
+put 18 -> blue
+put 6 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 48 -> green
+put 56 -> blue
+put 6 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 95 -> green
+put 120 -> blue
+put 6 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 79 -> red
+put 93 -> green
+put 117 -> blue
+put 6 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 97 -> green
+put 129 -> blue
+put 6 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 88 -> red
+put 108 -> green
+put 137 -> blue
+put 6 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 91 -> red
+put 108 -> green
+put 135 -> blue
+put 6 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 70 -> red
+put 91 -> green
+put 119 -> blue
+put 6 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 42 -> red
+put 41 -> green
+put 49 -> blue
+put 6 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 24 -> green
+put 18 -> blue
+put 6 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 36 -> red
+put 25 -> green
+put 19 -> blue
+put 6 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 39 -> red
+put 28 -> green
+put 22 -> blue
+put 6 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 22 -> green
+put 16 -> blue
+put 6 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 17 -> green
+put 3 -> blue
+put 5 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 22 -> green
+put 4 -> blue
+put 5 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 13 -> green
+put 3 -> blue
+put 5 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 22 -> green
+put 4 -> blue
+put 5 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 26 -> green
+put 2 -> blue
+put 5 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 26 -> green
+put 7 -> blue
+put 5 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 29 -> green
+put 5 -> blue
+put 5 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 25 -> green
+put 1 -> blue
+put 5 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 30 -> green
+put 6 -> blue
+put 5 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 29 -> green
+put 7 -> blue
+put 5 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 37 -> green
+put 10 -> blue
+put 5 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 45 -> green
+put 14 -> blue
+put 5 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 46 -> green
+put 14 -> blue
+put 5 -> y
+put 13 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 57 -> green
+put 18 -> blue
+put 5 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 33 -> red
+put 74 -> green
+put 24 -> blue
+put 5 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 69 -> green
+put 23 -> blue
+put 5 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 60 -> green
+put 20 -> blue
+put 5 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 47 -> green
+put 16 -> blue
+put 5 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 35 -> red
+put 50 -> green
+put 53 -> blue
+put 5 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 59 -> red
+put 79 -> green
+put 110 -> blue
+put 5 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 86 -> red
+put 94 -> green
+put 114 -> blue
+put 5 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 111 -> red
+put 115 -> green
+put 132 -> blue
+put 5 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 111 -> green
+put 135 -> blue
+put 5 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 88 -> red
+put 104 -> green
+put 130 -> blue
+put 5 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 83 -> red
+put 100 -> green
+put 126 -> blue
+put 5 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 63 -> green
+put 82 -> blue
+put 5 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 31 -> red
+put 23 -> green
+put 17 -> blue
+put 5 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 20 -> green
+put 15 -> blue
+put 5 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 26 -> red
+put 19 -> green
+put 14 -> blue
+put 5 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 16 -> green
+put 12 -> blue
+put 5 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 13 -> green
+put 3 -> blue
+put 4 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 17 -> green
+put 2 -> blue
+put 4 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 16 -> green
+put 2 -> blue
+put 4 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 18 -> green
+put 1 -> blue
+put 4 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 25 -> green
+put 4 -> blue
+put 4 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 29 -> green
+put 9 -> blue
+put 4 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 30 -> green
+put 7 -> blue
+put 4 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 35 -> green
+put 11 -> blue
+put 4 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 33 -> green
+put 6 -> blue
+put 4 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 31 -> green
+put 5 -> blue
+put 4 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 36 -> green
+put 9 -> blue
+put 4 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 45 -> green
+put 13 -> blue
+put 4 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 48 -> green
+put 16 -> blue
+put 4 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 31 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 28 -> red
+put 62 -> green
+put 21 -> blue
+put 4 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 43 -> red
+put 58 -> green
+put 52 -> blue
+put 4 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 100 -> green
+put 112 -> blue
+put 4 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 102 -> red
+put 97 -> green
+put 112 -> blue
+put 4 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 108 -> red
+put 92 -> green
+put 115 -> blue
+put 4 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 121 -> red
+put 115 -> green
+put 132 -> blue
+put 4 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 111 -> red
+put 114 -> green
+put 130 -> blue
+put 4 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 79 -> red
+put 94 -> green
+put 119 -> blue
+put 4 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 57 -> red
+put 74 -> green
+put 98 -> blue
+put 4 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 22 -> green
+put 18 -> blue
+put 4 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 25 -> red
+put 19 -> green
+put 16 -> blue
+put 4 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 30 -> red
+put 21 -> green
+put 16 -> blue
+put 4 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 20 -> red
+put 14 -> green
+put 11 -> blue
+put 4 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 3 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 27 -> red
+put 20 -> green
+put 15 -> blue
+put 4 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 19 -> green
+put 3 -> blue
+put 3 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 21 -> green
+put 2 -> blue
+put 3 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 13 -> red
+put 30 -> green
+put 10 -> blue
+put 3 -> y
+put 6 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 12 -> red
+put 31 -> green
+put 7 -> blue
+put 3 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 29 -> green
+put 6 -> blue
+put 3 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 14 -> red
+put 35 -> green
+put 9 -> blue
+put 3 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 40 -> green
+put 12 -> blue
+put 3 -> y
+put 11 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 43 -> green
+put 14 -> blue
+put 3 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 2 -> y
+put 12 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 32 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 128 -> red
+put 43 -> green
+put 20 -> blue
+put 3 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 150 -> red
+put 35 -> green
+put 19 -> blue
+put 3 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 148 -> red
+put 37 -> green
+put 19 -> blue
+put 3 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 141 -> red
+put 41 -> green
+put 21 -> blue
+put 3 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 150 -> red
+put 40 -> green
+put 20 -> blue
+put 3 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 148 -> red
+put 41 -> green
+put 20 -> blue
+put 3 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 70 -> red
+put 54 -> green
+put 24 -> blue
+put 3 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 56 -> red
+put 68 -> green
+put 31 -> blue
+put 3 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 69 -> green
+put 36 -> blue
+put 3 -> y
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 92 -> red
+put 70 -> green
+put 40 -> blue
+put 3 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 62 -> green
+put 35 -> blue
+put 3 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 80 -> red
+put 66 -> green
+put 36 -> blue
+put 3 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 91 -> red
+put 66 -> green
+put 39 -> blue
+put 3 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 68 -> red
+put 62 -> green
+put 31 -> blue
+put 3 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 47 -> red
+put 55 -> green
+put 48 -> blue
+put 3 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 93 -> red
+put 68 -> green
+put 96 -> blue
+put 3 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 92 -> red
+put 67 -> green
+put 95 -> blue
+put 3 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 98 -> red
+put 78 -> green
+put 103 -> blue
+put 3 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 110 -> red
+put 80 -> green
+put 113 -> blue
+put 3 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 110 -> red
+put 95 -> green
+put 117 -> blue
+put 3 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 110 -> red
+put 109 -> green
+put 121 -> blue
+put 3 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 90 -> red
+put 96 -> green
+put 113 -> blue
+put 3 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 32 -> red
+put 29 -> green
+put 31 -> blue
+put 3 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 17 -> green
+put 14 -> blue
+put 3 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 24 -> red
+put 17 -> green
+put 13 -> blue
+put 3 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 15 -> green
+put 12 -> blue
+put 3 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 18 -> red
+put 12 -> green
+put 9 -> blue
+put 3 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 21 -> red
+put 15 -> green
+put 12 -> blue
+put 3 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 18 -> green
+put 3 -> blue
+put 2 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 17 -> green
+put 3 -> blue
+put 2 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 22 -> green
+put 4 -> blue
+put 2 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 27 -> green
+put 8 -> blue
+put 2 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 10 -> red
+put 28 -> green
+put 6 -> blue
+put 2 -> y
+put 9 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 35 -> green
+put 10 -> blue
+put 2 -> y
+put 10 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 82 -> red
+put 93 -> green
+put 79 -> blue
+put 2 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 91 -> green
+put 78 -> blue
+put 2 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 66 -> red
+put 73 -> green
+put 63 -> blue
+put 2 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 87 -> green
+put 79 -> blue
+put 2 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 71 -> red
+put 77 -> green
+put 70 -> blue
+put 2 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 65 -> red
+put 73 -> green
+put 62 -> blue
+put 2 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 80 -> red
+put 86 -> green
+put 79 -> blue
+put 2 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 80 -> green
+put 71 -> blue
+put 2 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 79 -> red
+put 84 -> green
+put 77 -> blue
+put 2 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 73 -> red
+put 79 -> green
+put 72 -> blue
+put 2 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 66 -> red
+put 71 -> green
+put 62 -> blue
+put 2 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 79 -> red
+put 83 -> green
+put 77 -> blue
+put 2 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 60 -> red
+put 68 -> green
+put 58 -> blue
+put 2 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 37 -> red
+put 50 -> green
+put 36 -> blue
+put 2 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 89 -> red
+put 70 -> green
+put 94 -> blue
+put 2 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 91 -> red
+put 87 -> green
+put 100 -> blue
+put 2 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 92 -> red
+put 81 -> green
+put 99 -> blue
+put 2 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 108 -> red
+put 107 -> green
+put 119 -> blue
+put 2 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 102 -> red
+put 82 -> green
+put 107 -> blue
+put 2 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 82 -> green
+put 105 -> blue
+put 2 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 98 -> red
+put 89 -> green
+put 105 -> blue
+put 2 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 61 -> red
+put 58 -> green
+put 64 -> blue
+put 2 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 23 -> red
+put 17 -> green
+put 13 -> blue
+put 2 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 10 -> green
+put 8 -> blue
+put 2 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 17 -> red
+put 12 -> green
+put 9 -> blue
+put 2 -> y
+put 45 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 1 -> y
+put 46 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 14 -> green
+put 10 -> blue
+put 2 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 7 -> red
+put 18 -> green
+put 5 -> blue
+put 1 -> y
+put 0 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 6 -> red
+put 17 -> green
+put 4 -> blue
+put 1 -> y
+put 1 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 5 -> red
+put 19 -> green
+put 2 -> blue
+put 1 -> y
+put 2 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 23 -> green
+put 6 -> blue
+put 1 -> y
+put 3 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 4 -> red
+put 16 -> green
+put 1 -> blue
+put 1 -> y
+put 4 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 8 -> red
+put 22 -> green
+put 4 -> blue
+put 1 -> y
+put 5 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 9 -> red
+put 23 -> green
+put 5 -> blue
+put 1 -> y
+put 7 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 11 -> red
+put 27 -> green
+put 7 -> blue
+put 1 -> y
+put 8 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 19 -> red
+put 42 -> green
+put 14 -> blue
+put 1 -> y
+put 14 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 22 -> red
+put 50 -> green
+put 17 -> blue
+put 1 -> y
+put 15 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 111 -> green
+put 94 -> blue
+put 1 -> y
+put 17 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 99 -> red
+put 110 -> green
+put 94 -> blue
+put 1 -> y
+put 18 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 53 -> red
+put 57 -> green
+put 43 -> blue
+put 1 -> y
+put 19 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+put 25 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 83 -> red
+put 84 -> green
+put 79 -> blue
+put 1 -> y
+put 20 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 69 -> green
+put 63 -> blue
+put 1 -> y
+put 21 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 54 -> red
+put 58 -> green
+put 44 -> blue
+put 1 -> y
+put 22 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 82 -> red
+put 84 -> green
+put 78 -> blue
+put 1 -> y
+put 23 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 68 -> red
+put 70 -> green
+put 63 -> blue
+put 1 -> y
+put 24 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 82 -> red
+put 83 -> green
+put 78 -> blue
+put 1 -> y
+put 26 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 67 -> red
+put 70 -> green
+put 63 -> blue
+put 1 -> y
+put 27 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 52 -> red
+put 56 -> green
+put 43 -> blue
+put 1 -> y
+put 28 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 81 -> red
+put 83 -> green
+put 78 -> blue
+put 1 -> y
+put 29 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 53 -> red
+put 58 -> green
+put 47 -> blue
+put 1 -> y
+put 30 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 29 -> red
+put 48 -> green
+put 27 -> blue
+put 1 -> y
+put 33 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 85 -> red
+put 74 -> green
+put 91 -> blue
+put 1 -> y
+put 34 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 84 -> red
+put 74 -> green
+put 90 -> blue
+put 1 -> y
+put 35 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 84 -> red
+put 82 -> green
+put 92 -> blue
+put 1 -> y
+put 36 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 98 -> red
+put 84 -> green
+put 104 -> blue
+put 1 -> y
+put 37 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 95 -> red
+put 82 -> green
+put 101 -> blue
+put 1 -> y
+put 38 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 93 -> red
+put 85 -> green
+put 101 -> blue
+put 1 -> y
+put 39 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 89 -> red
+put 74 -> green
+put 94 -> blue
+put 1 -> y
+put 40 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 70 -> red
+put 49 -> green
+put 71 -> blue
+put 1 -> y
+put 41 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 15 -> green
+put 9 -> blue
+put 1 -> y
+put 42 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 11 -> green
+put 8 -> blue
+put 1 -> y
+put 43 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 16 -> red
+put 12 -> green
+put 9 -> blue
+put 1 -> y
+put 44 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue
+
+put 15 -> red
+put 11 -> green
+put 8 -> blue
+put 1 -> y
+put 47 -> x
+
+setrxy x y red
+setgxy x y green
+setbxy x y blue

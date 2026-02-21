@@ -1,0 +1,38 @@
+
+put R7 2
+put R2 1
+push R2 ; Sets the stack to be [0][1]
+
+input ; Moves the target number to R5
+mov R5 R1
+sub ; Does input - 1
+mov R3 R4 ; Moves the target number to R4
+
+:start
+
+put R7 1
+pop R1 ; Moves the first item to R1
+
+put R7 2
+pop R2 ; Moves the second item to R2
+
+add ; Sum the first and second items
+
+push R3 ; Put the sum as the new second item
+
+put R7 1
+push R2 ; Put the old second item as the new first item
+
+put R2 1
+mov R4 R1
+sub ; Subtract 1 from R4
+mov R3 R4
+
+mov R4 R1
+put R2 0
+gt ; If R4 is now 0, quit
+
+tjump R3 :start
+
+put R7 2
+pop R0
